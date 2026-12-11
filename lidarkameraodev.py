@@ -25,6 +25,8 @@ for aci, mesafe in zip(data["angle_deg"], data["range_m"]):
         enKucukMesafe = mesafe
         enKucukAci = aci
 
+
+print(f"En yakın engel: {enKucukMesafe} m, Açı: {enKucukAci}°")
 #seviye 2
 
 on = [] # 30 330
